@@ -134,4 +134,31 @@ See [BUILDING.md](BUILDING.md) for the full PyInstaller + Inno Setup recipe.
 
 MIT. Use it, change it, ship it.
 
+## Stage Rig Calculator Pro
+
+The free calculator in this repository is the open-source (MIT) part of the work. 
+For planning a real stage there is also a separate commercial Windows program by the same author.
+
+Stage Rig Calculator Pro plans infrared illuminators, motion-capture cameras, 
+projectors and screens before anything is hung.
+
+- Plan, Section and Audience views: camera coverage, blind spots, projection distances
+- Eye-exposure distances for infrared illuminators, taken from manufacturer data;
+- where the manufacturer gives no figure, an assumed distance is used and marked as an assumption.
+-  A planning aid, not a safety certification
+- Equipment database with 56 starter records, each with a source note; add your own
+- Client report as PDF, CSV or TXT in six languages: English, Russian, French, German, Chinese, Japanese (the last four machine-translated;
+- the English text is authoritative)
+- Works fully offline; your scenes stay on your computer
+- Perpetual license for version 1.x with 12 months of updates, no subscription; 14-day refund
+- Three license types: Personal, Pro and Institution (one location, up to 5 people);
+-  the software is the same in each. Orders are handled by Paddle, the Merchant of Record.
+
+Windows 11, 64-bit. The installer is not code-signed yet, so Windows SmartScreen may show a warning; 
+compare the SHA-256 checksum from your license e-mail.
+
+Website and prices: https://stagerigcalculator.com
+
+Stage Rig Calculator Pro is proprietary software. It is not part of this repository and is not covered by its MIT license.
+
 [Русская версия](README.ru.md)
