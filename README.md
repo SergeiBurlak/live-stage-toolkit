@@ -146,7 +146,7 @@ projectors and screens before anything is hung.
 - Eye-exposure distances for infrared illuminators, taken from manufacturer data;
 - where the manufacturer gives no figure, an assumed distance is used and marked as an assumption.
 -  A planning aid, not a safety certification
-- Equipment database with 56 starter records, each with a source note; add your own
+- Equipment database with 114 starter records, each with a source note; add your own
 - Client report as PDF, CSV or TXT in six languages: English, Russian, French, German, Chinese, Japanese (the last four machine-translated;
 - the English text is authoritative)
 - Works fully offline; your scenes stay on your computer
